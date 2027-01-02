@@ -1,0 +1,898 @@
+{
+ "periodo": [
+  "2 gennaio",
+  "8 gennaio"
+ ],
+ "palinsesto": [
+  {
+   "giorno": "Sab 2",
+   "slug": "sab",
+   "oggi": true,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "48° Festival del Circo di Montecarlo"
+    ],
+    [
+     "Rai 2",
+     "21:30",
+     "Ratatouille"
+    ],
+    [
+     "Rai 3",
+     "21:30",
+     "La città ideale"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "La promessa"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "Il Volo - Uno per tutti"
+    ],
+    [
+     "Italia 1",
+     "21:17",
+     "I Croods 2 - Una nuova era"
+    ],
+    [
+     "La7",
+     "20:35",
+     "Mr & Mrs Smith"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "Quel lungo viaggio di Natale"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Lezioni private"
+    ],
+    [
+     "Rai 4",
+     "21:20",
+     "No Exit"
+    ],
+    [
+     "Rai Movie",
+     "21:10",
+     "Green Book"
+    ],
+    [
+     "Rai Premium",
+     "21:20",
+     "Dove la trovi una come me, prima parte"
+    ],
+    [
+     "Iris",
+     "21:14",
+     "John Q"
+    ],
+    [
+     "La5",
+     "21:10",
+     "Il mestiere della vita"
+    ],
+    [
+     "Cine34",
+     "21:15",
+     "The Christmas Show"
+    ],
+    [
+     "20 Mediaset",
+     "21:06",
+     "First Strike"
+    ],
+    [
+     "Mediaset Extra",
+     "21:15",
+     "Le ali della vita"
+    ],
+    [
+     "Real Time",
+     "20:35",
+     "La cucina delle meraviglie"
+    ],
+    [
+     "DMAX",
+     "21:45",
+     "Blindati, viaggio nelle carceri"
+    ],
+    [
+     "Giallo",
+     "21:10",
+     "L'ispettore Barnaby"
+    ]
+   ]
+  },
+  {
+   "giorno": "Dom 3",
+   "slug": "dom",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "Aladdin"
+    ],
+    [
+     "Rai 2",
+     "21:00",
+     "F.B.I."
+    ],
+    [
+     "Rai 3",
+     "21:00",
+     "Report"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Zona bianca"
+    ],
+    [
+     "Canale 5",
+     "21:21",
+     "Far Away"
+    ],
+    [
+     "Italia 1",
+     "21:20",
+     "Zelig On"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Senza via di scampo"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "Il principe che ho sempre sognato"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Che tempo che fa - Best of"
+    ],
+    [
+     "Rai 4",
+     "21:20",
+     "Il 13° guerriero"
+    ],
+    [
+     "Rai Movie",
+     "21:10",
+     "Fermata d'autobus"
+    ],
+    [
+     "Rai Premium",
+     "21:20",
+     "Purché finisca bene - Se mi lasci ti sposo"
+    ],
+    [
+     "Iris",
+     "21:14",
+     "Uno di noi"
+    ],
+    [
+     "La5",
+     "21:10",
+     "Holiday Harmony"
+    ],
+    [
+     "Cine34",
+     "21:00",
+     "Un Natale a 5 stelle"
+    ],
+    [
+     "20 Mediaset",
+     "21:10",
+     "Fast & Furious - Solo parti originali"
+    ],
+    [
+     "Mediaset Extra",
+     "21:15",
+     "Tu si que vales"
+    ],
+    [
+     "Real Time",
+     "20:50",
+     "Casa a prima vista"
+    ],
+    [
+     "DMAX",
+     "21:45",
+     "Border Control Italia"
+    ],
+    [
+     "Giallo",
+     "21:10",
+     "Vera - Secret Santa"
+    ]
+   ]
+  },
+  {
+   "giorno": "Lun 4",
+   "slug": "lun",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "La Sirenetta"
+    ],
+    [
+     "Rai 2",
+     "21:30",
+     "Delitti in Paradiso - Un delitto sotto l'albero"
+    ],
+    [
+     "Rai 3",
+     "21:15",
+     "Pirandello - Il Gigante Innamorato"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Il Ragazzo di Campagna"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "Io Canto con Lorella Cuccarini"
+    ],
+    [
+     "Italia 1",
+     "21:20",
+     "The Transporter"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Il Grande Romanzo della Bibbia"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "GialappaShow - Il Meglio"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Cash or Trash - Il Natale dei Tesori"
+    ],
+    [
+     "Rai 4",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Movie",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Premium",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Iris",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La5",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Cine34",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "20 Mediaset",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Mediaset Extra",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Real Time",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "DMAX",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Giallo",
+     "",
+     "Palinsesto non disponibile"
+    ]
+   ]
+  },
+  {
+   "giorno": "Mar 5",
+   "slug": "mar",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "E Fuori Nevica, teatro con Vincenzo Salemme"
+    ],
+    [
+     "Rai 2",
+     "21:30",
+     "Storie al Bivio di Natale, seconda parte"
+    ],
+    [
+     "Rai 3",
+     "21:15",
+     "Mi Manda RaiTre Presenta"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Il Silenzio degli Innocenti"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "Verità Nascoste, seconda di tre serate"
+    ],
+    [
+     "Italia 1",
+     "21:20",
+     "Il Ciclone"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Jerry Maguire"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "MasterChef Italia 16"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Only Fun - Comico Show"
+    ],
+    [
+     "Rai 4",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Movie",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Premium",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Iris",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La5",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Cine34",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "20 Mediaset",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Mediaset Extra",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Real Time",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "DMAX",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Giallo",
+     "",
+     "Palinsesto non disponibile"
+    ]
+   ]
+  },
+  {
+   "giorno": "Mer 6",
+   "slug": "mer",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "20:35",
+     "Affari Tuoi - Speciale Lotteria Italia, serata della Befana con l'estrazione dei biglietti vincenti"
+    ],
+    [
+     "Rai 2",
+     "21:20",
+     "Alice attraverso lo specchio"
+    ],
+    [
+     "Rai 3",
+     "21:15",
+     "Anastasia, il classico con Ingrid Bergman"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Il Diritto di Opporsi"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "10 Giorni con i Suoi, prima visione"
+    ],
+    [
+     "Italia 1",
+     "21:20",
+     "Will Hunting"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Il Grande Romanzo della Bibbia"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "Mr. Crocodile Dundee"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Il Ballo di Natale"
+    ],
+    [
+     "Rai 4",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Movie",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Premium",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Iris",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La5",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Cine34",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "20 Mediaset",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Mediaset Extra",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Real Time",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "DMAX",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Giallo",
+     "",
+     "Palinsesto non disponibile"
+    ]
+   ]
+  },
+  {
+   "giorno": "Gio 7",
+   "slug": "gio",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "Che Dio ci aiuti 9, prima puntata della nuova stagione"
+    ],
+    [
+     "Rai 2",
+     "21:20",
+     "Ore 14 Sera"
+    ],
+    [
+     "Rai 3",
+     "21:15",
+     "A Complete Unknown, prima visione, film sulla giovinezza di Bob Dylan"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Il Marchese del Grillo"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "Chi vuol essere milionario? Il Torneo, con Gerry Scotti"
+    ],
+    [
+     "Italia 1",
+     "21:20",
+     "Io vi troverò"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Piazzapulita Speciale"
+    ],
+    [
+     "TV8",
+     "21:40",
+     "La Maschera di Zorro"
+    ],
+    [
+     "Nove",
+     "21:30",
+     "Only Fun - Comico Show"
+    ],
+    [
+     "Rai 4",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Movie",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Premium",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Iris",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La5",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Cine34",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "20 Mediaset",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Mediaset Extra",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Real Time",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "DMAX",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Giallo",
+     "",
+     "Palinsesto non disponibile"
+    ]
+   ]
+  },
+  {
+   "giorno": "Ven 8",
+   "slug": "ven",
+   "oggi": false,
+   "righe": [
+    [
+     "Rai 1",
+     "21:30",
+     "Tale e Quale Show Duetti, prima puntata con Carlo Conti"
+    ],
+    [
+     "Rai 2",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai 3",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rete 4",
+     "21:30",
+     "Quarto Grado, torna il programma di cronaca con Gianluigi Nuzzi"
+    ],
+    [
+     "Canale 5",
+     "21:20",
+     "Alex Bravo - Poliziotto a modo suo, prima puntata della nuova storia con Marco Bocci"
+    ],
+    [
+     "Italia 1",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La7",
+     "21:15",
+     "Propaganda Live, torna la serata con Diego Bianchi"
+    ],
+    [
+     "TV8",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Nove",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai 4",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Movie",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Rai Premium",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Iris",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "La5",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Cine34",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "20 Mediaset",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Mediaset Extra",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Real Time",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "DMAX",
+     "",
+     "Palinsesto non disponibile"
+    ],
+    [
+     "Giallo",
+     "",
+     "Palinsesto non disponibile"
+    ]
+   ]
+  }
+ ],
+ "palImg": {
+  "lun-rai1": "https://lh3.googleusercontent.com/d/13n-lOLSGIPxoZQs6ZXWzCBa9c3uHV_km",
+  "lun-rai2": "https://lh3.googleusercontent.com/d/1NSje8sjWwv2PlnOzkYf8Q3gWhIaIoQSL",
+  "lun-rai3": "https://lh3.googleusercontent.com/d/1ivCwcb9yFt-Gg-L53m4dUEjmhgzKf314",
+  "lun-rete4": "https://lh3.googleusercontent.com/d/1JCrWoi9eIVfzcZ69TcD5jecp31rAn7AG",
+  "lun-canale5": "https://lh3.googleusercontent.com/d/1JW-zN5lTymPtihzDS8D2vv-mNR5lSTHb",
+  "lun-italia1": "https://lh3.googleusercontent.com/d/1mUo6w7iXQrDLv6sHd6w_LF32ManiMsG7",
+  "lun-la7": "https://lh3.googleusercontent.com/d/1dxUJsY6V0_hB8OFZLMjsvD4LiKhO9FKT",
+  "lun-tv8": "https://lh3.googleusercontent.com/d/1NnLj9v_ALEBGvofPuRXjy2vg59VSbyPM",
+  "lun-nove": "https://lh3.googleusercontent.com/d/1Mc8i86-UuLpfL9bHaAo9D0k0GURVnj7y",
+  "lun-rai4": "https://lh3.googleusercontent.com/d/1nR8JUoicaKz9TX0N-Z7aeMg052NsVaga",
+  "lun-raimovie": "https://lh3.googleusercontent.com/d/1ZtuQVEHRL4snGsdQFPugGCzjbwtwngMq",
+  "lun-raipremium": "https://lh3.googleusercontent.com/d/15OGLW7hEqQvj41An2RrX-qtrJsKLn6RI",
+  "lun-iris": "https://lh3.googleusercontent.com/d/13GDp9popC-g5GwNtdNuBZpyfb7ZZb5dn",
+  "lun-la5": "https://lh3.googleusercontent.com/d/16vOelJZhJbnq4d2EE0RdIIlsItLUor2g",
+  "lun-cine34": "https://lh3.googleusercontent.com/d/1636fUodcRRioURPVAYQa7VCXYl-CD-UR",
+  "lun-20": "https://lh3.googleusercontent.com/d/1kja0BevW2BCDc916kSluMPaxjHT5R0mt",
+  "lun-extra": "https://lh3.googleusercontent.com/d/1joU8k0PTjgTLXWpRzsg9HruU33i89Iwe",
+  "lun-realtime": "https://lh3.googleusercontent.com/d/1Hd1lJEDgbvWCdpwkLh8I3Q3BYnOjYwcA",
+  "lun-dmax": "https://lh3.googleusercontent.com/d/1xOTkV2opzVYWoTMsVQNb0GThXxmBk8Py",
+  "lun-giallo": "https://lh3.googleusercontent.com/d/1IEa2T2IaLLNbuT06Mmenq1XqITgIQIls",
+  "mar-rai1": "https://lh3.googleusercontent.com/d/1UiUvcRku7bUWPhQpZ7KK0YJp6ceZnbZR",
+  "mar-rai2": "https://lh3.googleusercontent.com/d/1U756M-hgwTFBHV55R-a-Q3XgPxYzJziN",
+  "mar-rai3": "https://lh3.googleusercontent.com/d/1ztzvKnUVKJA-_QC_JyQZ_ZDEuLJ__CSc",
+  "mar-rete4": "https://lh3.googleusercontent.com/d/18oXx5qL1jhJ1Rh84Abqnxsow1TObAQVN",
+  "mar-canale5": "https://lh3.googleusercontent.com/d/1ZucntwD3ijEQAwcakW74ESdcq808OE2y",
+  "mar-italia1": "https://lh3.googleusercontent.com/d/15cJkNI7qJGXOw7sAoUFJusWgi58MorSt",
+  "mar-la7": "https://lh3.googleusercontent.com/d/1-skNQ56Zz1ii2_XcFuKJco4s0d0Mkkhv",
+  "mar-tv8": "https://lh3.googleusercontent.com/d/1BUsG_x9x2cFRGHdCYsBIGxS70JK0AOMx",
+  "mar-nove": "https://lh3.googleusercontent.com/d/1ah20DUW1xdVO6ymL4KHcfvHYCbBZDX28",
+  "mar-rai4": "https://lh3.googleusercontent.com/d/1nWQnaAPyJKxxkNQHm0SG7lFXJfAIEygX",
+  "mar-raimovie": "https://lh3.googleusercontent.com/d/1ZDHERF6zBu06KETmBR-KZxCh624Bm6rF",
+  "mar-raipremium": "https://lh3.googleusercontent.com/d/1dJecLxvjCH8dmqKHZAM8PayBGu2g_3K8",
+  "mar-iris": "https://lh3.googleusercontent.com/d/1eMGWgd4nqcjcO3HtRxync2p48WZlqk5x",
+  "mar-la5": "https://lh3.googleusercontent.com/d/1ySdGANr1_afkl34IzNZuAKAVsZB52SLC",
+  "mar-cine34": "https://lh3.googleusercontent.com/d/19G5PF0Rw7LsX5ZctsvkK-YAEclnZaLf9",
+  "mar-20": "https://lh3.googleusercontent.com/d/1G7XrYXEpORy9foMCkz6KARDA1GwpFgO0",
+  "mar-extra": "https://lh3.googleusercontent.com/d/1iZxozpH1nIn8XjJv4RX9xfL93F03viOo",
+  "mar-realtime": "https://lh3.googleusercontent.com/d/1HMfDK16fV3QgUC5IAHAxr_w8yNbRaBpx",
+  "mar-dmax": "https://lh3.googleusercontent.com/d/1nhwfXiaxLgWUZEjzKcJX8OsZV-Viy3l-",
+  "mar-giallo": "https://lh3.googleusercontent.com/d/1LfNhWiecAnTeLuDC3MySLNLB3i28w6ht",
+  "mer-rai1": "https://lh3.googleusercontent.com/d/1dffdVvJEh3e9TZ6eEYavwoScp62CDjs5",
+  "mer-rai2": "https://lh3.googleusercontent.com/d/1yr-x6ZOAI1xihKd7920Bi7P0NB47ByZg",
+  "mer-rai3": "https://lh3.googleusercontent.com/d/1e3vw9wZ4WgU5lOCn_PKJexdGcr-Nzrde",
+  "mer-rete4": "https://lh3.googleusercontent.com/d/13JsGyYvnCbzD3K0t3SjBuTCo54fI8kg7",
+  "mer-italia1": "https://lh3.googleusercontent.com/d/1UDZ4m8U0kBJQWfcIx0JN0YLoSmBm0ekX",
+  "mer-la7": "https://lh3.googleusercontent.com/d/124aYNd5KNIe06IrcSLrnNMNG-Lf1VT_A",
+  "mer-tv8": "https://lh3.googleusercontent.com/d/13crPx_lpxKHM0eQQNBL2Su9nvynGS3Yq",
+  "mer-nove": "https://lh3.googleusercontent.com/d/11-Hf9Q3ht4eNr-mMyn7iQnarx987R5Ly",
+  "mer-rai4": "https://lh3.googleusercontent.com/d/199pUc59Krf3Lf5DlAKNt-c7x_bAHKTCX",
+  "mer-raimovie": "https://lh3.googleusercontent.com/d/1GxFG6sWeu3ySbSrsL74msmwR2WuuumJA",
+  "mer-raipremium": "https://lh3.googleusercontent.com/d/1MLXFDYa7oviCn8P0iTQhKk6CGO-S0WGR",
+  "mer-iris": "https://lh3.googleusercontent.com/d/1HbRcAQkvsaFcEBbdEoWFxYRCFrsAYiJm",
+  "mer-la5": "https://lh3.googleusercontent.com/d/1AOFxe6BAC2315UevkjstLOASzKiJK8S6",
+  "mer-cine34": "https://lh3.googleusercontent.com/d/1uoZ64c986ex0QGRl4GYkftWrD5YTzBxs",
+  "mer-20": "https://lh3.googleusercontent.com/d/1vYTfFSSabwvaXqm34p6rnA8pLYKCeWHA",
+  "mer-extra": "https://lh3.googleusercontent.com/d/1cY_BKPeGGNW4xHTRYS6eBNpdU9_lfcL8",
+  "mer-realtime": "https://lh3.googleusercontent.com/d/1tjqlWGYpSBFPpez8D89dClWWPKM-Kq9e",
+  "mer-dmax": "https://lh3.googleusercontent.com/d/1WTSgx5C5SeHA5ASpRwao594Y_owMB2dQ",
+  "mer-giallo": "https://lh3.googleusercontent.com/d/14_eRn7FRXPLf-fvxBU8AVsO7H5_7kFd9",
+  "gio-rai1": "https://lh3.googleusercontent.com/d/1RWqmTDHbptM-gRBa6CVjMveO-_1wvDQK",
+  "gio-rai2": "https://lh3.googleusercontent.com/d/1naauFQvmBUJ1D5WDbZoCC2rLmrcGKrDn",
+  "gio-rai3": "https://lh3.googleusercontent.com/d/1d7mV3NJXWSivnOUpCH8laD2h6vNQ1lx6",
+  "gio-rete4": "https://lh3.googleusercontent.com/d/1uwoJ_6PfWMTdxYwDXYyAU8pqKzR2hHGF",
+  "gio-canale5": "https://lh3.googleusercontent.com/d/1hejrGSLhBbWaup92hY686HYILm--6Bsg",
+  "gio-italia1": "https://lh3.googleusercontent.com/d/1O3B4xGEu1t31iC7wHDn3tKKcFtfcVpUL",
+  "gio-la7": "https://lh3.googleusercontent.com/d/1P-42sqNiKTFQL73fJ5ZrkxWAQWdqZQRu",
+  "gio-tv8": "https://lh3.googleusercontent.com/d/1HdqdFS9Us8tlL0UfTRXnTxeDISt9_h55",
+  "gio-nove": "https://lh3.googleusercontent.com/d/1KAbxSKe_0I17ChLKX0Dl4484qa5TBtw0",
+  "gio-rai4": "https://lh3.googleusercontent.com/d/1C-n13KOD0qWvY2WKDXCKQZdhDD_Zat33",
+  "gio-raimovie": "https://lh3.googleusercontent.com/d/1bhfQy3crAmqSS39iy4ow1jFsx4qAmgrQ",
+  "gio-raipremium": "https://lh3.googleusercontent.com/d/1aZ_85PoOUwS-f8MmN3Ihkxjn4G23V3s4",
+  "gio-iris": "https://lh3.googleusercontent.com/d/1IXedk_qsXn6g_5F4XPWCFzpkHyv9Ad_R",
+  "gio-la5": "https://lh3.googleusercontent.com/d/13p3VZeVQYcHKth14kIlhzktQWcmOazJS",
+  "gio-cine34": "https://lh3.googleusercontent.com/d/15yprWj1quwW-e7-KFmWELcVZuoh8hzS5",
+  "gio-20": "https://lh3.googleusercontent.com/d/1uIOYeFQzpOF0oSU16l7JSO6BtdOSNgu7",
+  "gio-extra": "https://lh3.googleusercontent.com/d/1DlvD8o3DqEEFe8pI9gFmPrT6-9AspjNX",
+  "gio-realtime": "https://lh3.googleusercontent.com/d/1MC2FAoHDninfYZrku_3l20ZcTKI3y9u_",
+  "gio-dmax": "https://lh3.googleusercontent.com/d/1YpGyFZ_JjabUcJ5_JgfMvN_ddTDt_4gT",
+  "gio-giallo": "https://lh3.googleusercontent.com/d/1dpB1_7Y53ON7dsYPBgyo0bcvC1CJnRPA",
+  "ven-rai1": "https://lh3.googleusercontent.com/d/1Gt_DVmJmIzIS4SZ7NZqVMiQjLUcNkH0p",
+  "ven-rai2": "https://lh3.googleusercontent.com/d/1Kd9dK0gxh8fWLcB0FqJ1i3vlnQwKOIoj",
+  "ven-rai3": "https://lh3.googleusercontent.com/d/1Hi0pwT8F7IeZdbCfzXba4sxF0kyWoN9c",
+  "ven-rete4": "https://lh3.googleusercontent.com/d/1ThHw9Ak_7ZdZyVdDGg_MxYm1iawoYHIh",
+  "ven-canale5": "https://lh3.googleusercontent.com/d/1RoqkhpyboJkS7u-gBnOtUpmi8P4SbRvT",
+  "ven-italia1": "https://lh3.googleusercontent.com/d/1KgwT1WATczMub9wsx3ku7rX0gvbeyvYS",
+  "ven-la7": "https://lh3.googleusercontent.com/d/1tOub5yDyMYn42JUcz7XPUFdZ2jCY8lc-",
+  "ven-tv8": "https://lh3.googleusercontent.com/d/1XZLev7rR1hYkv4qnE80iVkCAPkqNZOFG",
+  "ven-nove": "https://lh3.googleusercontent.com/d/1sQ1utzehMqPOS948VBtZb80m1r9UjWJi",
+  "ven-rai4": "https://lh3.googleusercontent.com/d/1uvUbNXv4Xe2ROV6v1FsVTYqD79L6q0u1",
+  "ven-raimovie": "https://lh3.googleusercontent.com/d/1FvBPrVWwUHCJKFObEdbxAz1H5hQscrK0",
+  "ven-raipremium": "https://lh3.googleusercontent.com/d/1A2OXykQip9zJ7kUHhkteBoEzKUpca-zo",
+  "ven-iris": "https://lh3.googleusercontent.com/d/17d5JpqjR3SPqyRh4PDiPGjVb6jPLrbnB",
+  "ven-la5": "https://lh3.googleusercontent.com/d/1fyaAQzyjlnS7yg9sGeXAEFxy5b9BIY2v",
+  "ven-cine34": "https://lh3.googleusercontent.com/d/1E91shYicCrzGamOWmELrs22eVD6RaeC7",
+  "ven-20": "https://lh3.googleusercontent.com/d/1YzzeoRCWhReURdK28b2zIqPRXdpWLN3Y",
+  "ven-extra": "https://lh3.googleusercontent.com/d/1J6VGH2bdwIPEku1_1b_QwmS1wlTkK6ba",
+  "ven-realtime": "https://lh3.googleusercontent.com/d/1aYDI4WsFsTmgszQfwE9DbHmUEYztooJ0",
+  "ven-dmax": "https://lh3.googleusercontent.com/d/1-TE0I_lAPsSwvRjMAglF6eVGJG_f2iEL",
+  "ven-giallo": "https://lh3.googleusercontent.com/d/1pM3a9oo03eMWQPrJAxEMRbXnAvgBu9eZ",
+  "sab-rai1": "https://lh3.googleusercontent.com/d/1C4Gstu6hSEuyCOxVWZ2HDrHEzMsYoI-g",
+  "sab-rai2": "https://lh3.googleusercontent.com/d/1oBc3QdJlRrwLxyM4hM1lSenbJGLDeTjz",
+  "sab-rai3": "https://lh3.googleusercontent.com/d/1gReCTo3tlQ0VMZgHCatnXYwkSNHAUFZy",
+  "sab-rete4": "https://lh3.googleusercontent.com/d/1GKsAzknuCO03hiQfeDlR5TVJGw4CyVet",
+  "sab-canale5": "https://lh3.googleusercontent.com/d/1J5PUsnlS_g3BTTBnc_MIQN28vrwUL2AK",
+  "sab-italia1": "https://lh3.googleusercontent.com/d/1TG2E-nJoKT0Pcfh6LenweKaBdeHYYqfx",
+  "sab-la7": "https://lh3.googleusercontent.com/d/11nRYwYhfkhifEekIS2aOjXsfYsPujJMQ",
+  "sab-tv8": "https://lh3.googleusercontent.com/d/1iaVk2YWV_dyKwoec6lbms7_JvL3j3-8D",
+  "sab-nove": "https://lh3.googleusercontent.com/d/18LWN4XBDNOvtT_vaAKH9XnPgOHgilIWC",
+  "sab-rai4": "https://lh3.googleusercontent.com/d/1CesjpIri9d7mLb1Rp0mYuefTUHeeftj4",
+  "sab-raimovie": "https://lh3.googleusercontent.com/d/14WuRnhVdrGAy4d65Wv3NmjipEPiVzOyf",
+  "sab-raipremium": "https://lh3.googleusercontent.com/d/152Xsor_dRjI2p5MMfiF2Mq046D80UAx_",
+  "sab-iris": "https://lh3.googleusercontent.com/d/1MN0C7c9GNVVFP6qxSi36gA4_M6K9RBLQ",
+  "sab-la5": "https://lh3.googleusercontent.com/d/1iMzP6y9Qbi_gOQZfGO99YKkrmaI2_lbr",
+  "sab-cine34": "https://lh3.googleusercontent.com/d/1kRNtR2PNELVtErBn0k-z-tane0OWMKcl",
+  "sab-20": "https://lh3.googleusercontent.com/d/1lyQqxYzLboMqxr7z7oX_ohMRcWgEyuQn",
+  "sab-extra": "https://lh3.googleusercontent.com/d/1-PvJqKURmTDFPPWHL_sV4EpDxKQryqy7",
+  "sab-realtime": "https://lh3.googleusercontent.com/d/1DnlCWX4NaTgrpbuyEiDe9IO2u3LRMcGj",
+  "sab-dmax": "https://lh3.googleusercontent.com/d/1z1pZZTzl3_3ITlhM4rXYF3bEp8zw38b7",
+  "sab-giallo": "https://lh3.googleusercontent.com/d/1skhD-uIJFcXmqHd3hx-_Rr1EAncZhB_0",
+  "dom-rai1": "https://lh3.googleusercontent.com/d/1lotw5u_yMbzSip6i1UJUk2FU14WpUaFK",
+  "dom-rai2": "https://lh3.googleusercontent.com/d/1Jh-s3TIcn4TXZipua_Fsv9PgHPmE7s-3",
+  "dom-rai3": "https://lh3.googleusercontent.com/d/1XOwxacKJ4spajymDMqk6DRtB_dssvTRe",
+  "dom-rete4": "https://lh3.googleusercontent.com/d/1ReeHO6X4BPw_PxhyRl2S3u_Ll1OB751z",
+  "dom-canale5": "https://lh3.googleusercontent.com/d/1leC8gl_xmFZjdS9ypYEiqUgAR6w7g2yb",
+  "dom-italia1": "https://lh3.googleusercontent.com/d/11l0tQwU7FqaUuQQIhqhgifnBZUglsusD",
+  "dom-la7": "https://lh3.googleusercontent.com/d/1PuTZjSwkXuzEbJ_xxAXEFY5CprzytdUv",
+  "dom-tv8": "https://lh3.googleusercontent.com/d/1YxykPl2uYbNZqW9dX08aEpNqEi1I1oae",
+  "dom-nove": "https://lh3.googleusercontent.com/d/11ATxGxWXhZQCyRdeX_YqdEINm9f6wRlJ",
+  "dom-rai4": "https://lh3.googleusercontent.com/d/19eOvQRRnBZ3CNrzDiUUmo4btpWvTplrz",
+  "dom-raimovie": "https://lh3.googleusercontent.com/d/1m_Hd92yziYuND49I9nTjAviHLwm4HRZN",
+  "dom-raipremium": "https://lh3.googleusercontent.com/d/1qz7jUmc4rEWlHzh89lt42xUwc1_iLFCu",
+  "dom-iris": "https://lh3.googleusercontent.com/d/11tjF7SlgxHc8mAvA12XeYLAvH3Ue7k9Q",
+  "dom-la5": "https://lh3.googleusercontent.com/d/1VpKQymwywcUFVGYtIN1qR_JeDgvi4rbB",
+  "dom-cine34": "https://lh3.googleusercontent.com/d/1LOmM05bF0kfvk0IVSD-4rFAQnTW6EF3n",
+  "dom-20": "https://lh3.googleusercontent.com/d/1yk9ZTi1xSFj1MM_dV1C8-N6Tej8zf7i2",
+  "dom-extra": "https://lh3.googleusercontent.com/d/17jgrPsc8kH_cWFh-rWD-KtUo7sA4V2Nk",
+  "dom-realtime": "https://lh3.googleusercontent.com/d/1GmiN-uvC2XUc_0Epfn4kApzyUT7z0P_Y",
+  "dom-dmax": "https://lh3.googleusercontent.com/d/1_dAeQC0fbUUstRkPrQkIotjKp30b1kEZ",
+  "dom-giallo": "https://lh3.googleusercontent.com/d/12DmDB87ZX_MWe8j6q7sEy0xGYHNDzjyq"
+ }
+}
